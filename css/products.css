@@ -1,0 +1,145 @@
+/* ===================================
+   ATO Brand - Products Page Styles
+   =================================== */
+
+/* --- Page Header --- */
+.page-header {
+  background: var(--color-primary);
+  padding: 60px 0;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.page-header p {
+  font-size: 15px;
+  color: var(--color-gray);
+}
+
+/* --- Category Filter --- */
+.category-filter {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: var(--header-height);
+  background: var(--color-white);
+  z-index: 100;
+}
+
+.filter-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 100px;
+  border: 1.5px solid var(--color-border);
+  background: var(--color-white);
+  color: var(--color-gray);
+  transition: all var(--transition);
+}
+
+.filter-btn:hover {
+  border-color: var(--color-green);
+  color: var(--color-green);
+}
+
+.filter-btn.active {
+  background: var(--color-green);
+  border-color: var(--color-green);
+  color: var(--color-white);
+}
+
+/* --- Product Grid --- */
+.products-section {
+  padding: 48px 0 100px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--grid-gap);
+}
+
+.products-count {
+  font-size: 13px;
+  color: var(--color-gray);
+  margin-bottom: 24px;
+}
+
+.products-count strong {
+  color: var(--color-dark);
+  font-weight: 600;
+}
+
+/* --- No Results --- */
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 0;
+  color: var(--color-gray);
+}
+
+.no-results p {
+  font-size: 16px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 40px 0;
+  }
+
+  .page-header h1 {
+    font-size: 26px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filter-inner {
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .filter-btn {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .product-card .card-name {
+    font-size: 13px;
+  }
+
+  .product-card .card-price {
+    font-size: 14px;
+  }
+}
