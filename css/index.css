@@ -24,7 +24,6 @@
   top: -120px;
   width: 60px;
   height: 60px;
-  background-image: url('../assets/interaction/ato_pattern.png');
   background-size: contain;
   background-repeat: no-repeat;
   opacity: 0;
@@ -48,17 +47,100 @@
   }
 }
 
-/* --- Hero Banner --- */
+/* --- Hero Banner Slider --- */
 .hero-banner {
   width: 100%;
   overflow: hidden;
   position: relative;
 }
 
-.hero-banner img {
+.slider {
+  position: relative;
   width: 100%;
-  height: auto;
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 1.2s ease;
+  will-change: transform;
+  gap: 0;
+}
+
+.slide {
+  min-width: 100%;
+  width: 100%;
+  flex-shrink: 0;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
   display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Arrows */
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--color-dark);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  z-index: 10;
+  transition: background var(--transition), transform var(--transition);
+  backdrop-filter: blur(4px);
+}
+
+.slider-arrow:hover {
+  background: rgba(255, 255, 255, 0.95);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.slider-prev {
+  left: 20px;
+}
+
+.slider-next {
+  right: 20px;
+}
+
+/* Dots */
+.slider-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.slider-dots .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--color-white);
+  background: transparent;
+  cursor: pointer;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.slider-dots .dot.active {
+  background: var(--color-white);
+  transform: scale(1.2);
 }
 
 /* --- Brand Message Section --- */
@@ -290,6 +372,30 @@
 }
 
 @media (max-width: 768px) {
+  .slider-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .slider-prev {
+    left: 12px;
+  }
+
+  .slider-next {
+    right: 12px;
+  }
+
+  .slider-dots {
+    bottom: 12px;
+    gap: 8px;
+  }
+
+  .slider-dots .dot {
+    width: 8px;
+    height: 8px;
+  }
+
   .hero-banner {
     aspect-ratio: auto;
   }

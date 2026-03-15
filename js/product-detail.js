@@ -7,6 +7,13 @@ document.addEventListener('DOMContentLoaded', () => {
   renderRelatedProducts();
 });
 
+// Re-render when hash changes (related product click)
+window.addEventListener('hashchange', () => {
+  renderProductDetail();
+  renderRelatedProducts();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
 /**
  * Render product detail based on URL hash
  */
