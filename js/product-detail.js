@@ -7,11 +7,9 @@ document.addEventListener('DOMContentLoaded', () => {
   renderRelatedProducts();
 });
 
-// Re-render when hash changes (related product click)
+// Navigate to new product on hash change (full page reload)
 window.addEventListener('hashchange', () => {
-  renderProductDetail();
-  renderRelatedProducts();
-  window.scrollTo(0, 0);
+  location.reload();
 });
 
 /**
