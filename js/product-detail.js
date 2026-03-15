@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
 window.addEventListener('hashchange', () => {
   renderProductDetail();
   renderRelatedProducts();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo(0, 0);
 });
 
 /**
@@ -120,6 +120,7 @@ function renderDetailImages(product) {
     return;
   }
 
+  section.style.display = '';
   list.innerHTML = product.detailImages.map(src =>
     `<img src="${src}" alt="${product.name} 상세" loading="lazy">`
   ).join('');

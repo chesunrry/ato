@@ -38,7 +38,7 @@ const PRODUCTS = [
   {
     id: 'cookie',
     name: '아토 곡물 쿠키',
-    price: 12000,
+    price: 2500,
     originalPrice: 15000,
     category: '식품',
     badge: 'BEST',
@@ -51,9 +51,7 @@ const PRODUCTS = [
       'assets/판매 물품/아토 쿠키 (3).png'
     ],
     detailImages: [
-      'assets/상세페이지/캐릭터포스터-아토의곡물쿠키-202457019-이선아.jpg',
-      'assets/상세페이지/아토곡물쿠키초록.jpg',
-      'assets/상세페이지/아토곡물쿠키노랑.jpg'
+      'assets/상세페이지/캐릭터포스터-아토의곡물쿠키-202457019-이선아.jpg'
     ]
   },
   {
@@ -139,6 +137,22 @@ const PRODUCTS = [
     thumbnail: 'assets/판매 물품/아토 로션.png',
     images: [
       'assets/판매 물품/아토 로션.png'
+    ],
+    detailImages: []
+  },
+  {
+    id: 'clover-juice',
+    name: '아토 네잎클로버 주스',
+    price: 2000,
+    originalPrice: 3000,
+    category: '식품',
+    badge: 'NEW',
+    description: '네잎클로버 추출물이 들어간 아이를 위한 건강 주스입니다. 자연 그대로의 맛과 영양을 담았습니다.',
+    features: ['무첨가 · 무색소', '네잎클로버 추출물', '6개월 이상', 'HACCP 인증'],
+    thumbnail: 'assets/판매 물품/아토 음료 (1).png',
+    images: [
+      'assets/판매 물품/아토 음료 (1).png',
+      'assets/판매 물품/아토 음료 (2).png'
     ],
     detailImages: [
       'assets/상세페이지/캐릭터포스터-아토의네잎클로버주스-202457019 이선아.jpg'

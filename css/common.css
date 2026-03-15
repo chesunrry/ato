@@ -403,25 +403,7 @@ body {
   font-size: 12px;
 }
 
-/* Footer Floating Character */
-.footer-floating {
-  width: 100%;
-  overflow: hidden;
-  background: var(--color-dark);
-  padding-top: 24px;
-}
 
-.footer-floating img {
-  width: 100%;
-  display: block;
-  opacity: 0.15;
-  animation: floatUpDown 3s ease-in-out infinite;
-}
-
-@keyframes floatUpDown {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-12px); }
-}
 
 /* --- Scroll Reveal Animation --- */
 .reveal {
