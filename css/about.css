@@ -1,0 +1,158 @@
+/* ===================================
+   ATO Brand - About Page Styles
+   =================================== */
+
+/* --- About Hero --- */
+.about-hero {
+  background: var(--color-primary);
+  padding: 100px 0;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 16px;
+  letter-spacing: -0.03em;
+}
+
+.about-hero p {
+  font-size: 17px;
+  color: var(--color-gray);
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* --- Brand Values --- */
+.brand-values {
+  padding: 100px 0;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.value-card {
+  text-align: center;
+  padding: 40px 24px;
+}
+
+.value-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 20px;
+}
+
+.value-icon.green {
+  background: rgba(47, 180, 74, 0.1);
+}
+
+.value-icon.yellow {
+  background: rgba(246, 206, 24, 0.15);
+}
+
+.value-icon.dark {
+  background: rgba(34, 31, 31, 0.08);
+}
+
+.value-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.value-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.8;
+}
+
+/* --- Brand Sheet --- */
+.brand-sheet {
+  background: var(--color-light-gray);
+  padding: 80px 0;
+}
+
+.brand-sheet-image {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.brand-sheet-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- Character Gallery --- */
+.character-gallery {
+  padding: 100px 0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.gallery-grid-item {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.gallery-grid-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.gallery-grid-item:hover img {
+  transform: scale(1.05);
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .values-grid {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 60px 0;
+  }
+
+  .about-hero h1 {
+    font-size: 28px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brand-sheet {
+    padding: 48px 0;
+  }
+}
